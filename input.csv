@@ -1,0 +1,7 @@
+type,block_id,vote_id,view
+block,0x54b,,0
+vote,0x54b,v1,
+block,0xfe3,,1
+vote,0xfe3,v2,
+block,0xab8,,2
+vote,0xab8,v3,
